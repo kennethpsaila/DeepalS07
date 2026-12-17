@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Deepal Home</string>
+    <string name="widget_name">Deepal status</string>
+    <string name="widget_description">Battery, range, charging and lock state</string>
+</resources>
