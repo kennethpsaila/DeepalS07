@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deepal S07 app icon: an electric SUV with a charging badge, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M20.00,58.00 a34,34 0 1,0 68.00,0 a34,34 0 1,0 -68.00,0 Z"><aapt:attr name="android:fillColor"><gradient android:type="radial" android:centerX="54" android:centerY="58" android:gradientRadius="34"><item android:offset="0" android:color="#38FFFFFF"/><item android:offset="1" android:color="#00FFFFFF"/></gradient></aapt:attr></path>
+    <path android:fillColor="#73061A40" android:pathData="M27,72.6 a27,2.5 0 1,0 54,0 a27,2.5 0 1,0 -54,0 Z"/>
+    <path android:pathData="M76.00,55.00 a7,7 0 1,0 14.00,0 a7,7 0 1,0 -14.00,0 Z"><aapt:attr name="android:fillColor"><gradient android:type="radial" android:centerX="83" android:centerY="55" android:gradientRadius="7"><item android:offset="0" android:color="#CC5CF0FF"/><item android:offset="1" android:color="#005CF0FF"/></gradient></aapt:attr></path>
+    <path android:pathData="M26.5,66.5 L26.5,59 C26.5,57 27.6,55.6 29.6,54.9 L33.4,53.6 C36.2,49.6 40.6,46.2 45.6,44.6 C49,43.6 52.6,43.2 56.4,43.2 L62.4,43.2 C66,43.2 69.2,44.3 71.9,46.4 L76.6,50.6 C80.4,51.3 82.7,53 83.4,55.6 L83.9,58 C84.2,59.6 84.3,61.4 84.3,63.2 L84.3,66.5 C84.3,67.9 83.2,69 81.8,69 L79.6,69 A7.1,7.1 0 0,0 65.4,69 L44.6,69 A7.1,7.1 0 0,0 30.4,69 L29,69 C27.6,69 26.5,67.9 26.5,66.5 Z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="0" android:startY="43" android:endX="0" android:endY="66"><item android:offset="0" android:color="#FFFFFFFF"/><item android:offset="1" android:color="#FFCFE3FF"/></gradient></aapt:attr></path>
+    <group>
+        <clip-path android:pathData="M26.5,66.5 L26.5,59 C26.5,57 27.6,55.6 29.6,54.9 L33.4,53.6 C36.2,49.6 40.6,46.2 45.6,44.6 C49,43.6 52.6,43.2 56.4,43.2 L62.4,43.2 C66,43.2 69.2,44.3 71.9,46.4 L76.6,50.6 C80.4,51.3 82.7,53 83.4,55.6 L83.9,58 C84.2,59.6 84.3,61.4 84.3,63.2 L84.3,66.5 C84.3,67.9 83.2,69 81.8,69 L79.6,69 A7.1,7.1 0 0,0 65.4,69 L44.6,69 A7.1,7.1 0 0,0 30.4,69 L29,69 C27.6,69 26.5,67.9 26.5,66.5 Z"/>
+        <path android:fillColor="#FF1B3A66" android:pathData="M20,64.3 L90,64.3 L90,75 L20,75 Z"/>
+    </group>
+    <path android:strokeColor="#B3FFFFFF" android:strokeWidth="1" android:strokeLineCap="round" android:pathData="M48.5,42.3 L64.5,42.3"/>
+    <path android:pathData="M43.6,48 C47.8,45.9 52.4,45.2 56.6,45.2 L62.2,45.2 C65,45.2 67.4,46 69.6,47.6 L74.6,52.2 L40.8,52.2 C41.5,50.5 42.4,49.1 43.6,48 Z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="41" android:startY="46" android:endX="74" android:endY="52"><item android:offset="0" android:color="#FF0B2A5B"/><item android:offset="1" android:color="#FF1D5FB8"/></gradient></aapt:attr></path>
+    <path android:fillColor="#2EFFFFFF" android:pathData="M47,47.4 C49.6,46.4 52.2,46.1 55,46 L51.8,50.4 L44.6,50.4 C45.2,49.2 46,48.2 47,47.4 Z"/>
+    <path android:fillColor="#FFF2F7FF" android:pathData="M58.8,45.2 L60.2,45.2 L60.2,52.2 L58.8,52.2 Z"/>
+    <path android:strokeColor="#FFA9C6EA" android:strokeWidth="0.6" android:strokeLineCap="round" android:pathData="M34.5,56.8 C46,56.1 64,56.1 80,56.6"/>
+    <path android:fillColor="#FFA9C6EA" android:pathData="M50.5,54.4 L54,54.4 L54,55.1 L50.5,55.1 Z M62.4,54.4 L65.9,54.4 L65.9,55.1 L62.4,55.1 Z"/>
+    <path android:fillColor="#FF22E3F5" android:pathData="M77.4,53.4 L83.2,54.8 L83.5,56 L77,55 Z"/>
+    <path android:fillColor="#FFFF5A4E" android:pathData="M27,56 L32.6,54.4 L32.9,55.6 L27,57.4 Z"/>
+    <path android:fillColor="#FF0F2747" android:pathData="M31.30,69.00 a6.2,6.2 0 1,0 12.40,0 a6.2,6.2 0 1,0 -12.40,0 Z"/>
+    <path android:fillColor="#FFE8F1FF" android:pathData="M33.30,69.00 a4.2,4.2 0 1,0 8.40,0 a4.2,4.2 0 1,0 -8.40,0 Z"/>
+    <path android:fillColor="#FF9DB8DA" android:pathData="M37.10,65.00 L37.90,65.00 L37.90,67.90 L37.10,67.90 Z M41.18,67.38 L41.43,68.14 L38.67,69.04 L38.42,68.28 Z M40.17,72.00 L39.53,72.47 L37.82,70.13 L38.47,69.65 Z M35.47,72.47 L34.83,72.00 L36.53,69.65 L37.18,70.13 Z M33.57,68.14 L33.82,67.38 L36.58,68.28 L36.33,69.04 Z"/>
+    <path android:fillColor="#FF1667C9" android:pathData="M36.10,69.00 a1.4,1.4 0 1,0 2.80,0 a1.4,1.4 0 1,0 -2.80,0 Z"/>
+    <path android:fillColor="#FF0F2747" android:pathData="M66.30,69.00 a6.2,6.2 0 1,0 12.40,0 a6.2,6.2 0 1,0 -12.40,0 Z"/>
+    <path android:fillColor="#FFE8F1FF" android:pathData="M68.30,69.00 a4.2,4.2 0 1,0 8.40,0 a4.2,4.2 0 1,0 -8.40,0 Z"/>
+    <path android:fillColor="#FF9DB8DA" android:pathData="M72.10,65.00 L72.90,65.00 L72.90,67.90 L72.10,67.90 Z M76.18,67.38 L76.43,68.14 L73.67,69.04 L73.42,68.28 Z M75.17,72.00 L74.53,72.47 L72.82,70.13 L73.47,69.65 Z M70.47,72.47 L69.83,72.00 L71.53,69.65 L72.18,70.13 Z M68.57,68.14 L68.82,67.38 L71.58,68.28 L71.33,69.04 Z"/>
+    <path android:fillColor="#FF1667C9" android:pathData="M71.10,69.00 a1.4,1.4 0 1,0 2.80,0 a1.4,1.4 0 1,0 -2.80,0 Z"/>
+    <path android:fillColor="#FFFFC233" android:pathData="M41,21.5 a8.5,8.5 0 1,0 0.01,0 Z"/>
+    <path android:fillColor="#FF0B3D91" android:pathData="M42.2,24.2 L37.6,30.8 L40.6,30.8 L39.4,35.6 L44.4,28.6 L41.4,28.6 Z"/>
+</vector>
