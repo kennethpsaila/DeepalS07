@@ -1,0 +1,11 @@
+<resources>
+    <color name="launcher_background">#E0607E</color>
+    <color name="widget_bg">#E6FFFFFF</color>
+    <color name="widget_text">#FF0E1A2B</color>
+    <color name="widget_muted">#FF55606F</color>
+    <color name="widget_accent">#FF4F86C6</color>
+    <color name="widget_button">#FFE6EDF6</color>
+    <color name="widget_button_text">#FF24446B</color>
+    <color name="widget_summer">#FFD9480F</color>
+    <color name="widget_winter">#FF0062CC</color>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Deepal S07</string>
+    <string name="widget_name">Deepal status</string>
+    <string name="widget_description">Battery, range, charging and lock state</string>
+    <string name="widget_battery_name">Deepal battery</string>
+    <string name="widget_battery_description">Charge level and range in a small square</string>
+    <string name="widget_controls_name">Deepal controls</string>
+    <string name="widget_controls_description">Lock, climate on or off, flash the lights, 30-second alarm</string>
+    <string name="widget_modes_name">Summer and Winter Mode</string>
+    <string name="widget_modes_description">Start Summer or Winter Mode (asks you to confirm)</string>
+    <string name="widget_trips_name">Deepal trips</string>
+    <string name="widget_trips_description">Your last trip and the past 7 days</string>
+</resources>
