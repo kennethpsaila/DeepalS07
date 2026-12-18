@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.DeepalS07" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#E6ECF4</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Launch screen: the app icon on the app's background, then the opening animation takes over. -->
+    <style name="Theme.DeepalS07.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#E6ECF4</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/launcher_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.DeepalS07</item>
+    </style>
+</resources>
